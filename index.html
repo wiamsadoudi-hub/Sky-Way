@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="./sky.css">
+<title>SkyWay Travel</title>
+</head>
+<body>
+
+<header>
+  <h1>Algeria Travel Agency </h1>
+  <nav>
+    <a href="#trips">Trips</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Slider -->
+<section class="hero">
+  <img src="./2.jpeg" class="slide">
+  <img src="./3.jpeg" class="slide">
+ 
+  
+  <h2 style="font-family: 'Cinzel'; font-size:90px;color:rgb(1, 27, 61);">SkyWay Travel</h2>
+</section>
+
+<section class="section" id="trips">
+  <h3 >International Trips✈️</h3>
+  <p >SkyWay Travel ✈️🌍 is a professional travel agency dedicated to turning your travel dreams 💭 
+    into unforgettable experiences 🌟. We specialize in international trips 🌐, carefully selected destinations 🏖️🏔️, 
+    and customized travel packages 🎒 designed to meet your needs and budget 💰. From flight bookings ✈️ and hotel 
+    reservations 🏨 to visa assistance 🛂 and guided tours 🗺️, our team is committed to providing reliable, comfortable 🛋️,
+     and stress-free journeys. With SkyWay Travel, the world is closer than ever — explore it with confidence and style 😎.</p>
+<br><br><br><br>
+ 
+  <div class="trips" id="tripContainer">
+  
+    <!-- Turkey - Istanbul -->
+<div class="card">
+  <div class="card-slider">
+    <img src=".//turk.jpeg" class="card-slide" style="opacity:1">
+    <img src="./turk2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./turk3.jpeg" class="card-slide" style="opacity:0">
+    <img src="./turk4.jpeg" class="card-slide" style="opacity:0">
+  </div>
+  <div class="body">
+    <h4>Turkey - Istanbul</h4>
+    <p>4 days in Istanbul, explore famous markets and mosques.</p>
+    <div class="price">€1800</div>
+    <button onclick="bookTrip('Turkey - Istanbul',1800)">Book Now</button>
+  </div>
+</div>
+
+<!-- Russia - Moscow -->
+<div class="card">
+  <div class="card-slider">
+    <img src="./russe1.jpeg" class="card-slide" style="opacity:1">
+    <img src="./russe2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./russe3.jpeg class="card-slide" style="opacity:0">
+    <img src="./russe4.jpeg class="card-slide" style="opacity:0">
+  </div>
+  <div class="body">
+    <h4>Russia - Moscow</h4>
+    <p>5 days in Moscow, visit Red Square, Kremlin and St. Basil's Cathedral.</p>
+    <div class="price">€2200</div>
+    <button onclick="bookTrip('Russia - Moscow',2200)">Book Now</button>
+  </div>
+</div>
+
+<!-- Saudi Arabia - Riyadh -->
+<div class="card">
+  <div class="card-slider">
+    <img src="./sd1.jpeg" class="card-slide" style="opacity:1">
+    <img src="./sd2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./sd3.jpeg" class="card-slide" style="opacity:0">
+    <img src="./sd4.jpeg" class="card-slide" style="opacity:0">
+  </div>
+  <div class="body">
+    <h4>Saudi Arabia - Riyadh</h4>
+    <p>4 days in Riyadh, explore historical sites and modern attractions.</p>
+    <div class="price">€2000</div>
+    <button onclick="bookTrip('Saudi Arabia - Riyadh',2000)">Book Now</button>
+  </div>
+</div>
+
+<!-- Qatar - Doha -->
+<div class="card">
+  <div class="card-slider">
+    <img src="./dh1.jpeg" class="card-slide" style="opacity:1">
+    <img src="./dh2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./dh3.jpeg" class="card-slide" style="opacity:0">
+    <img src="./dh4.jpeg" class="card-slide" style="opacity:0">
+    <img src="./dh5.jpeg" class="card-slide" style="opacity:0">
+  </div>
+  <div class="body">
+    <h4>Qatar - Doha</h4>
+    <p>3 days in Doha, enjoy modern architecture and cultural sites.</p>
+    <div class="price">€1800</div>
+    <button onclick="bookTrip('Qatar - Doha',1800)">Book Now</button>
+  </div>
+</div>
+
+<!-- UAE - Dubai -->
+<div class="card">
+  <div class="card-slider">
+    <img src="./db1.jpeg" class="card-slide" style="opacity:1">
+    <img src="./db2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./db3.jpeg" class="card-slide" style="opacity:0">
+    <img src="./db4.jpeg" class="card-slide" style="opacity:0">
+    <img src="./db5.jpeg" class="card-slide" style="opacity:0">
+  </div>
+  <div class="body">
+    <h4>UAE - Dubai</h4>
+    <p>5 days in Dubai, explore Burj Khalifa, Palm Jumeirah and desert safari.</p>
+    <div class="price">€2500</div>
+    <button onclick="bookTrip('UAE - Dubai',2500)">Book Now</button>
+  </div>
+</div>
+
+<!-- Canada - Toronto -->
+<div class="card">
+  <div class="card-slider">
+    <img src="./c1.jpeg" class="card-slide" style="opacity:1">
+    <img src="./c2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./c3.jpeg" class="card-slide" style="opacity:0">
+    <img src="./c4.jpg" class="card-slide" style="opacity:0">
+  </div>
+  <div class="body">
+    <h4>Canada - Toronto</h4>
+    <p>6 days in Toronto, visit CN Tower, Niagara Falls and downtown attractions.</p>
+    <div class="price">€3000</div>
+    <button onclick="bookTrip('Canada - Toronto',3000)">Book Now</button>
+  </div>
+</div>
+
+<!-- Spain - Barcelona -->
+<div class="card">
+  <div class="card-slider">
+    <img src="./spain1.jpeg" class="card-slide" style="opacity:1">
+    <img src="./spain2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./spain3.jpeg" class="card-slide" style="opacity:0">
+    <img src="./spain4.jpeg" class="card-slide" style="opacity:0">
+  </div>
+  <div class="body">
+    <h4>Spain - Barcelona</h4>
+    <p>6 days in Barcelona, visit Sagrada Familia and beautiful beaches.</p>
+    <div class="price">€2200</div>
+    <button onclick="bookTrip('Spain - Barcelona',2200)">Book Now</button>
+  </div>
+</div>
+
+<!-- China - Beijing -->
+<div class="card">
+  <div class="card-slider">
+    <img src="./ch1.jpeg" class="card-slide" style="opacity:1">
+    <img src="./ch2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./ch3.jpeg" class="card-slide" style="opacity:0">
+    <img src="./ch4.jpeg" class="card-slide" style="opacity:0">
+  </div>
+  <div class="body">
+    <h4>China - Beijing</h4>
+    <p>5 days in Beijing, visit the Great Wall, Forbidden City and temples.</p>
+    <div class="price">€2700</div>
+    <button onclick="bookTrip('China - Beijing',2700)">Book Now</button>
+  </div>
+</div>
+
+<!-- Korea - Seoul -->
+<div class="card">
+  <div class="card-slider">
+    <img src="./k1.jpeg" class="card-slide" style="opacity:1">
+    <img src="./k2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./k3.jpeg" class="card-slide" style="opacity:0">
+    <img src="./k4.jpeg" class="card-slide" style="opacity:0">
+  </div>
+  <div class="body">
+    <h4>Korea - Seoul</h4>
+    <p>5 days in Seoul, explore palaces, street markets and modern attractions.</p>
+    <div class="price">€2600</div>
+    <button onclick="bookTrip('Korea - Seoul',2600)">Book Now</button>
+  </div>
+</div>
+
+    <div class="card">
+  <!-- Slider داخل الكارت -->
+  <div class="card-slider">
+    <img src="./fr1.jpeg" class="card-slide" style="opacity:1">
+    <img src="./fr2.jpeg" class="card-slide" style="opacity:0">
+    <img src="./fr3.jpeg" class="card-slide" style="opacity:0">
+    <img src="./fr4.jpeg" class="card-slide" style="opacity:0">
+  </div>
+
+  <div class="body">
+    <h4>France - Paris</h4>
+    <p>5 days in Paris, visit famous landmarks like the Eiffel Tower and the Louvre.</p>
+    <div class="price">€2500</div>
+    <button onclick="bookTrip('France - Paris',2500)">Book Now</button>
+  </div>
+</div>
+
+
+
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h3>Contact Us / Booking</h3>
+  <div class="contact-form">
+    <input type="text" placeholder="Name" id="name">
+    <input type="email" placeholder="Email" id="email">
+    <input type="text" placeholder="Phone Number" id="phone">
+    <input type="text" placeholder="Trip Name" id="trip">
+    <textarea rows="4" placeholder="Message" id="message"></textarea>
+    <button onclick="sendBooking()">Send via WhatsApp</button>
+  </div>
+</section>
+
+<footer>
+  © 2025 Algeria Travel Agency
+</footer>
+
+<script>
+
+
+  document.addEventListener("DOMContentLoaded", function(){
+
+  const slides = document.querySelectorAll(".hero .slide");
+  let index = 0;
+
+  setInterval(() => {
+    slides[index].style.opacity = 0;
+    index = (index + 1) % slides.length;
+    slides[index].style.opacity = 1;
+  }, 3000);
+
+});
+// Slider
+let slides = document.querySelectorAll('.slide');
+let currentSlide = 0;
+setInterval(() => {
+  slides[currentSlide].style.opacity = 0;
+  currentSlide = (currentSlide+1) % slides.length;
+  slides[currentSlide].style.opacity = 1;
+}, 4000);
+
+// Filter Trips
+function filterTrips(country){
+  const cards = document.querySelectorAll('#tripContainer .card');
+  cards.forEach(card => {
+    if(country === 'all' || card.dataset.country === country){
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+// Book Trip Button
+function bookTrip(name,price){
+  document.getElementById('trip').value = name;
+  alert(`You selected the trip: ${name} (€${price})\nPlease fill your info below to confirm.`);
+}
+
+// Send WhatsApp
+function sendBooking(){
+  const name = document.getElementById('name').value;
+  const email = document.getElementById('email').value;
+  const phone = document.getElementById('phone').value;
+  const trip = document.getElementById('trip').value;
+  const message = document.getElementById('message').value;
+
+  if(!name || !email || !phone || !trip){
+    alert('Please fill all required fields!');
+    return;
+  }
+
+  let text = `Hello! I would like to book the trip: ${trip}\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nMessage: ${message}`;
+  let url = `https://wa.me/213xxxxxxxxx?text=${encodeURIComponent(text)}`;
+  window.open(url,'_blank');
+}
+
+
+// سلايدر داخل الكارت
+document.querySelectorAll('.card').forEach(card => {
+  let slides = card.querySelectorAll('.card-slide');
+  let current = 0;
+  setInterval(() => {
+    slides[current].style.opacity = 0;
+    current = (current+1) % slides.length;
+    slides[current].style.opacity = 1;
+  }, 3000); // كل 3 ثواني
+});
+</script>
+
+</body>
+</html>
